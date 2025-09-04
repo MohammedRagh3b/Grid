@@ -1,0 +1,500 @@
+
+* , *::after , *::before{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    
+  
+  
+}
+
+a,p{
+      font-family: "Open Sans", sans-serif;
+  color: #A8A3A7;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 26px;
+  
+}
+
+
+h1 , h2 , h3 , h4 , h5, h6{
+    
+  font-family: "Arvo", serif;
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+  font-style: normal;
+  
+  color: #333333;
+}
+.title{
+    font-family: "Montserrat", sans-serif;
+    color: #A2A3A7;
+    line-height: 20px;
+    font-size: 12px;
+    font-weight: 700;
+
+}
+
+
+.container {
+   
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 2fr 2fr 2fr 2fr 2fr 2fr 1fr 2fr ;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    " learn learn"
+    "iphone iphone"
+    " kaybord games"
+    " imac imac"
+    "twiter popular"
+    " muchbetter  popular"
+    "experince experince"
+    "  vision vision ";
+}
+
+ 
+ .iphone{
+
+  grid-area: iphone;
+    background-color: #FFFFFF;
+  
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+    padding-top: 60px;
+ }
+
+.iphone .content{
+    padding: 30px;
+    width: 50%;
+    padding-left: 30px;
+    
+    
+}
+.iphone .content h3{
+    margin: 0;
+  padding: 0;
+    
+}
+ .iphone .img{
+    width: 50%;
+
+ }
+  .iphone .img img{
+    width: 80%;
+    display: block;
+  }
+
+
+.learn { 
+    grid-area: learn;
+    background-color: #F7F8F9;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+ }
+
+
+
+  .learn .learn-content{
+    text-align: center;
+    
+  }
+
+  .learn .learn-content h1{
+    font-size: 48px;
+    line-height: 60px;
+    font-weight: 400;
+      margin: 0;
+     padding: 0;
+  }
+
+  .learn .learn-content a{
+    font-weight: 400;
+    line-height: 26px;
+    color: #27B9CD;
+  }
+
+
+
+  .container .kaybord {
+    grid-area: kaybord;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    background-color: tomato;
+  }
+
+  .container .kaybord .k-img img{
+    width: 90%;
+    display: block;
+    margin: auto;
+    
+  }
+  .container .kaybord .content{
+    
+    text-align: center;
+    
+  }
+    .container .kaybord .content h3{
+         color: #FFFBFB;
+         font-weight: 700;
+         line-height: 32px;
+         font-size: 22px;
+    }
+  .container .kaybord .content a{
+    color: #FFC80A;
+    text-decoration: none;
+    font-weight: 700;
+    line-height: 26px;
+
+  }
+  
+  
+
+  .imac{
+     grid-area: imac;
+    grid-area: imac; 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-inline: 20px;
+
+     .title{
+   padding-left: 20px;
+
+  }
+  h3{
+    
+    margin: 0;
+  }
+
+    
+
+
+  }
+
+  .imac .mac-img img{
+    width: 60%;
+    display: block;
+  
+  }
+
+  .imac .mac-img{
+   
+    width: 50%;
+   display:flex;
+   flex-wrap: wrap;
+   flex-direction: column;
+   align-content: end;
+   justify-content: end;
+   row-gap: 60px;
+  }
+  
+  .imac .content{
+    width: 50%;
+    padding-top: 60px;
+    
+  }
+
+  .imac .content a{
+    text-decoration: none;
+    color:#27B9CD;
+
+  }
+
+   .imac .content p{
+    padding-right: 30px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+   }
+
+
+   .games{
+    grid-area: games; 
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+   }
+
+   .games .g-img img{
+    width: 100%;
+    display: block;
+   }
+   .games .g-img {
+    width: 50%;
+   }
+   .games .g-content{
+    width: 50%;
+    text-align: center;
+   }
+   .games .g-content a{
+    text-decoration: none;
+    color:#27B9CD;
+   }
+
+
+  .twiter{
+    grid-area: twiter;
+    background-color: #35CFED;
+   }
+
+   
+
+   .twiter .content{
+    width: 70%;
+    margin: auto;
+    
+    height: 300px;
+    /* background-image:radial-gradient( circle at center, rgba(0, 0 , 0 ,0.04) ); */
+    background-color: rgba(0, 0 , 0 ,0.04);
+    border-radius: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(18%);
+   
+   }
+
+
+   .twiter .content .c-img{
+    width: 25%;
+   }
+   .twiter .content .c-img img{
+    width: 90%;
+    display: block;
+   }
+
+   .twiter .content .c-content{
+    width: 75%;
+    text-align: center;
+   }
+
+    .twiter .content .c-content h3{
+      color: #FFFFFF;
+    }
+
+
+    
+.experince { grid-area: experince;
+    background-color: fuchsia;
+ }
+
+    .experince{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      align-items: center;
+      text-align: center;
+      background-color: #FFFFFF;
+
+    }
+
+    .experince .content p{
+      width: fit-content;
+      margin: 0;
+      padding: 0; 
+      color: #FFFFFF;
+      padding: 3px  12px;
+      background-color: #7BC424;
+      border-radius: 10px;
+      font-family: 'open sance';
+      margin: auto;
+      
+    }
+
+
+    
+.vision { grid-area: vision;
+    background-color: forestgreen;
+ }
+
+    .vision{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      background-color: #2C2C2C;
+
+    }
+
+    .vision .v-img{
+      width: 50%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+
+    }
+
+    .vision .v-img img{
+      width: 50%;
+      display: block;
+    }
+
+    .vision .v-content{
+      width: 50%;
+       padding-bottom: 20px;
+      
+    }
+
+    .vision .v-content h3{
+      color: #FFFFFF;
+      padding-left: 20px;
+
+    }
+
+
+    
+    .popular {
+    grid-area: popular;
+    background-color: #8F76BC;
+   }
+
+    .popular .p-img{
+      /* width: 100%; */
+      background-color: #8166B0;
+      border-radius: 50%;
+      padding: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: column;
+      margin-top: 35%;
+      align-items: center;
+      
+      
+    }
+
+    .popular .p-img p img{
+      width: 12px;
+    }
+
+    .popular .p-img p{
+    color: white;
+    }
+
+    .popular .p-img .title{
+      background-color: #8B72B6;
+      padding: 5px 12px;
+      border-radius: 12px;
+    }
+
+    .popular .p-img > img{
+      width: 70%;
+      display: block;
+      padding-top: 10px;
+    }
+
+    .popular .p-content p{
+    color: white;
+      
+    }
+
+    .popular .p-content h2{
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 36px;
+    margin: 0;
+    }
+
+    .popular .p-content{
+      text-align: center;
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      color: white;
+      
+    }
+    .popular .p-content button{
+      padding: 15px 25px;
+      border-radius: 30px;
+      background-color: #FFC80A;
+      margin-top: 10px;
+      border: none;
+      cursor: pointer;
+    }
+
+
+
+   .muchbetter{
+    grid-area: muchbetter;
+
+   background-color: #93B6B7;
+   display: flex;
+   flex-wrap: wrap;
+   flex-direction: column;
+   justify-content: flex-end;
+   align-items: center;
+   position: relative;
+  
+   }
+   
+
+   .muchbetter .end .m-img{
+    background-image: url(../images/UX.png);
+    background-position: center;
+    background-size: cover;
+    /* background-color: #8F76BC; */
+
+   }
+
+   .muchbetter .end .m-img img{
+    width: 80%;
+    display: block;
+    margin: auto ;
+    padding-top: 15px;
+   }
+
+   .muchbetter .m-content{ 
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    
+   }
+
+   .muchbetter .m-content p{
+    width: fit-content;
+    background-color: tomato;
+    padding: 0 10px;
+    border-radius: 10px;
+    color: white;
+    font-size: 8px;
+    font-weight: 700;
+    line-height: 22px;
+   }
+   .muchbetter .end{
+    
+    display: flex;
+   flex-wrap: wrap;
+   flex-direction: column;
+    justify-content: flex-end;
+    align-items: center; 
+    width: 85%;
+    text-align: center;
+   }
+
+   .muchbetter .end h3{
+    margin: 0;
+    color: white;
+    font-weight: 700;
+
+
+   }
